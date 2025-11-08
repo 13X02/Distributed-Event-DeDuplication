@@ -1,0 +1,16 @@
+# Web server
+fastapi
+uvicorn[standard]
+websockets
+
+# Redis
+redis
+
+# PostgreSQL
+sqlalchemy
+psycopg2-binary
+alembic
+
+# Utilities
+pydantic-settings
+asyncio

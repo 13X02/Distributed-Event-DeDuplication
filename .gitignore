@@ -1,0 +1,104 @@
+# macOS / Windows
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Logs & runtime
+*.log
+npm-debug.log*
+yarn-debug.log*
+pnpm-debug.log*
+coverage/
+coverage.out
+*.pid
+*.pid.lock
+*.seed
+tmp/
+temp/
+*.tmp
+
+# Environment / secrets
+.env
+.env.*
+.env.local
+*.key
+*.pem
+*.crt
+secrets.json
+
+# Node.js
+node_modules/
+dist/
+build/
+.cache/
+*.tgz
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+venv/
+.venv/
+env/
+ENV/
+pip-wheel-metadata/
+*.egg-info/
+.eggs/
+.pytest_cache/
+
+# Go
+/bin/
+/pkg/
+/vendor/
+*.exe
+*.test
+
+# Java / JVM
+target/
+*.class
+*.jar
+*.war
+*.ear
+
+# Rust
+/target/
+Cargo.lock
+
+# C / C++
+*.o
+*.obj
+*.so
+*.a
+*.out
+
+# Docker / Compose
+docker-compose.override.yml
+docker-compose.*.yml
+Dockerfile.build
+
+# Kubernetes
+*.kubeconfig
+*.yaml.kustomize
+
+# IDEs & editors
+.vscode/
+.idea/
+*.iml
+*.iws
+*.ipr
+*.suo
+*.swp
+*~
+
+# CI / build artifacts
+build/
+dist/
+release/
+*.zip
+*.tar.gz
+
+# Misc
+coverage/
+.npmrc.local
+yarn.lock
+.pnpm-store/
